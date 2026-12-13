@@ -1,64 +1,17 @@
 {
-  "name": "LiamChii",
+  "name": "My Example Source",
   "subtitle": "A source for all of my apps",
   "description": "Welcome to my source! Here you'll find all of my apps.",
   "iconURL": "https://example.com/source_icon.png",
   "headerURL": "https://example.com/source_header.png",
   "website": "https://example.com",
   "fediUsername": "example",
-  "patreonURL": "https://patreon.com/mycampaign",
   "tintColor": "#F54F32",
   "nsfw": false,
   "featuredApps": [
     "com.example.myapp",
     "com.example.anotherapp",
   ],
-  "apps": [
-    {
-      "name": "StikDebug",
-      "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StikDebug Team",
-      "subtitle": "On-device JIT enabler and device toolbox.",
-      "localizedDescription": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice.  Note: Requires LocalDevVPN, cannot be natively used inside LiveContainer to enable JIT for the same LiveContainer.",
-      "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
-      "tintColor": "#3B86F7",
-      "size": 11996559,
-      "screenshots": {
-        "iphone": [
-          {
-            "width": 1290,
-            "height": 2796,
-            "imageURL": "https://stikdebug.xyz/assets/source/home.png"
-          },
-          {
-            "width": 1290,
-            "height": 2796,
-            "imageURL": "https://stikdebug.xyz/assets/source/scripts.png"
-          },
-          {
-            "width": 1290,
-            "height": 2796,
-            "imageURL": "https://stikdebug.xyz/assets/source/settings.png"
-          }
-        ]
-      },
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the ip of the target device.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your connection. This can be turned off in settings.",
-          "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your connection. This can be turned off in settings."
-        }
-      },
-      "versions": [
-        {
-          "version": "3.3.0",
-          "date": "2026-12-10",
-          "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-          "size": 17353262,
-          "minOSVersion": "17.4"
-        }
-  ],
+  "apps": [],
   "news": [],
 }
